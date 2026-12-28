@@ -1,0 +1,16 @@
+{
+  "inbox_1": [
+    {"company": "Northwind", "type": "interview", "date": "2026-12-14"}
+  ],
+  "inbox_2": [
+    {"company": "BluePeak", "type": "assessment", "date": "2026-12-11"},
+    {"company": "GreenLeaf", "type": "interview", "date": "2026-12-16"}
+  ],
+  "inbox_3": [
+    {"company": "Redwood", "type": "assessment", "date": "2026-12-13"}
+  ],
+  "inbox_4": [
+    {"company": "Silverline", "type": "interview", "date": "2026-12-18"}
+  ],
+  "inbox_5": []
+}

@@ -1,0 +1,22 @@
+{
+  "inbox_1": [
+    {"id": 1, "from": "jobs@northwind.example", "date": "2026-12-07", "subject": "Interview invitation", "body": "We would like to interview you on 2026-12-14 at 10:00."},
+    {"id": 2, "from": "news@shoes.example", "date": "2026-12-07", "subject": "50% off today", "body": "Our winter sale ends tonight."}
+  ],
+  "inbox_2": [
+    {"id": 1, "from": "talent@bluepeak.example", "date": "2026-12-07", "subject": "Your coding assessment", "body": "Please finish the BluePeak assessment by this Friday."},
+    {"id": 2, "from": "hr@greenleaf.example", "date": "2026-12-08", "subject": "Interview confirmed", "body": "Your GreenLeaf interview is on 16 December 2026."},
+    {"id": 3, "from": "blog@careertips.example", "date": "2026-12-08", "subject": "Ace your next interview", "body": "Read our 10 best interview tips."}
+  ],
+  "inbox_3": [
+    {"id": 1, "from": "no-reply@codetests.example", "date": "2026-12-08", "subject": "Your OA from Redwood", "body": "Your link expires 5 days after the date of this email."}
+  ],
+  "inbox_4": [
+    {"id": 1, "from": "forward@mailrelay.example", "date": "2026-12-09", "subject": "Fwd: Next steps", "body": "Can you join an interview on 2026-12-18? Originally sent by: hiring@silverline.example (Silverline)"},
+    {"id": 2, "from": "bank@money.example", "date": "2026-12-09", "subject": "Your statement is ready", "body": "Log in to view your statement."}
+  ],
+  "inbox_5": [
+    {"id": 1, "from": "jobs@oakwood.example", "date": "2026-12-10", "subject": "Your application", "body": "Thank you for applying. We will not be moving forward."},
+    {"id": 2, "from": "deals@travel.example", "date": "2026-12-10", "subject": "Cheap flights", "body": "Book by 2026-12-20."}
+  ]
+}
