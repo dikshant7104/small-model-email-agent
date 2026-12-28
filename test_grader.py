@@ -1,4 +1,4 @@
-"""Checks that the data and the grader behave as expected."""
+# Checks that the data and the grader behave as expected.
 import json
 from datetime import date
 

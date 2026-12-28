@@ -1,4 +1,4 @@
-"""Marks an agent's answer against the answer key."""
+# Marks an agent's answer against the answer key.
 
 
 def simplify(item):

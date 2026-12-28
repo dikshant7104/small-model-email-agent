@@ -1,6 +1,5 @@
-"""Shows the grader working on inbox_2, using made-up agent answers."""
+# Shows the grader working on inbox_2, using made-up agent answers.
 import json
-
 from grader import grade
 
 with open("data/answers.json") as file:
