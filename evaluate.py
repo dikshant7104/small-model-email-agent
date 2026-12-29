@@ -7,11 +7,14 @@ from model import load_settings, make_model
 
 MODEL =load_settings()["MODEL"]
 
-SPLIT = sys.argv[1] 
+if len(sys.argv) > 1:
+    SPLIT = sys.argv[1]
+else:
+    SPLIT = "train"
 
-with open(f"data/{SPLIT}inboxes.json") as file:
+with open(f"data/{SPLIT}_inboxes.json") as file:
     inboxes = json.load(file)
-with open(f"data/{SPLIT}answers.json") as file:
+with open(f"data/{SPLIT}_answers.json") as file:
     answers = json.load(file)
 with open("prompt.txt") as file:
     prompt = file.read()
@@ -34,5 +37,5 @@ correct = sum(1 for r in results if r["passed"])
 print("Score:", correct, "out of", len(results))
 print("Tokens in and out:", model.input_tokens, model.output_tokens)
 
-with open(f"data/{SPLIT}results.json", "w") as file:
+with open(f"data/{SPLIT}_results.json", "w") as file:
     json.dump(results, file, indent=2)
