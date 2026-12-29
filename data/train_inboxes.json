@@ -1,0 +1,868 @@
+{
+  "train_1": [
+    {
+      "id": 1,
+      "from": "school@courses.example",
+      "date": "2027-02-27",
+      "subject": "Interview skills course",
+      "body": "Our paid course starts on 2027-03-13."
+    },
+    {
+      "id": 2,
+      "from": "jobs@willowridge.example",
+      "date": "2027-03-02",
+      "subject": "Next step: online test",
+      "body": "Willowridge invites you to take an online test. It closes on 15 March 2027."
+    },
+    {
+      "id": 3,
+      "from": "news@techweekly.example",
+      "date": "2027-03-03",
+      "subject": "Is the coding challenge dead?",
+      "body": "This week we look at how companies hire."
+    },
+    {
+      "id": 4,
+      "from": "jobs@eaglevale.example",
+      "date": "2027-03-04",
+      "subject": "Interview cancelled",
+      "body": "The Eaglevale role is closed, so your interview on 2027-03-14 is cancelled."
+    }
+  ],
+  "train_2": [
+    {
+      "id": 1,
+      "from": "jobs@winterwick.example",
+      "date": "2027-02-07",
+      "subject": "Phone screen",
+      "body": "A recruiter from Winterwick will call you for a phone screen on 21 February 2027."
+    },
+    {
+      "id": 2,
+      "from": "school@courses.example",
+      "date": "2027-02-08",
+      "subject": "Interview skills course",
+      "body": "Our paid course starts on 2027-02-11."
+    },
+    {
+      "id": 3,
+      "from": "shop@parcels.example",
+      "date": "2027-02-09",
+      "subject": "Your order has shipped",
+      "body": "It should arrive on 2027-02-23."
+    },
+    {
+      "id": 4,
+      "from": "jobs@stonegate.example",
+      "date": "2027-02-10",
+      "subject": "Application received",
+      "body": "Thank you for applying to Stonegate. We will be in touch."
+    },
+    {
+      "id": 5,
+      "from": "jobs@meadowridge.example",
+      "date": "2027-02-10",
+      "subject": "Interview invitation",
+      "body": "Meadowridge would like to interview you on February 19."
+    },
+    {
+      "id": 6,
+      "from": "news@techweekly.example",
+      "date": "2027-02-11",
+      "subject": "Is the coding challenge dead?",
+      "body": "This week we look at how companies hire."
+    }
+  ],
+  "train_3": [
+    {
+      "id": 1,
+      "from": "bank@money.example",
+      "date": "2027-01-25",
+      "subject": "Your statement is ready",
+      "body": "Log in to view your statement."
+    },
+    {
+      "id": 2,
+      "from": "forward@mailrelay.example",
+      "date": "2027-01-26",
+      "subject": "Fwd: Interview confirmed",
+      "body": "Your interview with Cedargate is on February 3."
+    },
+    {
+      "id": 3,
+      "from": "jobs@stonewick.example",
+      "date": "2027-01-26",
+      "subject": "Application received",
+      "body": "Thank you for applying to Stonewick. We will be in touch."
+    },
+    {
+      "id": 4,
+      "from": "school@courses.example",
+      "date": "2027-01-29",
+      "subject": "Interview skills course",
+      "body": "Our paid course starts on 2027-02-07."
+    },
+    {
+      "id": 5,
+      "from": "jobs@silverford.example",
+      "date": "2027-01-30",
+      "subject": "Your application",
+      "body": "Silverford will not be moving forward with your application."
+    },
+    {
+      "id": 6,
+      "from": "blog@careertips.example",
+      "date": "2027-01-30",
+      "subject": "Ace your next interview",
+      "body": "Read our 10 best interview tips."
+    }
+  ],
+  "train_4": [
+    {
+      "id": 1,
+      "from": "jobs@cedarwick.example",
+      "date": "2027-01-13",
+      "subject": "Application received",
+      "body": "Thank you for applying to Cedarwick. We will be in touch."
+    },
+    {
+      "id": 2,
+      "from": "news@techweekly.example",
+      "date": "2027-01-13",
+      "subject": "Is the coding challenge dead?",
+      "body": "This week we look at how companies hire."
+    },
+    {
+      "id": 3,
+      "from": "forward@mailrelay.example",
+      "date": "2027-01-14",
+      "subject": "Fwd: Your OA from Cedarford",
+      "body": "Your OA link is ready. Please finish it by January 16."
+    },
+    {
+      "id": 4,
+      "from": "shop@parcels.example",
+      "date": "2027-01-14",
+      "subject": "Your order has shipped",
+      "body": "It should arrive on 2027-01-25."
+    },
+    {
+      "id": 5,
+      "from": "jobs@meadowstead.example",
+      "date": "2027-01-15",
+      "subject": "Phone screen",
+      "body": "A recruiter from Meadowstead will call you for a phone screen on the date 6 days after this email was sent."
+    },
+    {
+      "id": 6,
+      "from": "jobs@meadowstead.example",
+      "date": "2027-01-16",
+      "subject": "Interview rescheduled",
+      "body": "Your Meadowstead interview has been moved. The new date is the date 8 days after this email was sent."
+    },
+    {
+      "id": 7,
+      "from": "jobs@maplefield.example",
+      "date": "2027-01-17",
+      "subject": "Your application",
+      "body": "Maplefield will not be moving forward with your application."
+    },
+    {
+      "id": 8,
+      "from": "jobs@willowridge.example",
+      "date": "2027-01-17",
+      "subject": "Interview cancelled",
+      "body": "The Willowridge role is closed, so your interview on 2027-01-21 is cancelled."
+    }
+  ],
+  "train_5": [
+    {
+      "id": 1,
+      "from": "news@techweekly.example",
+      "date": "2027-01-24",
+      "subject": "Is the coding challenge dead?",
+      "body": "This week we look at how companies hire."
+    },
+    {
+      "id": 2,
+      "from": "shop@parcels.example",
+      "date": "2027-01-26",
+      "subject": "Your order has shipped",
+      "body": "It should arrive on 2027-02-06."
+    },
+    {
+      "id": 3,
+      "from": "blog@careertips.example",
+      "date": "2027-01-28",
+      "subject": "Ace your next interview",
+      "body": "Read our 10 best interview tips."
+    },
+    {
+      "id": 4,
+      "from": "bank@money.example",
+      "date": "2027-01-28",
+      "subject": "Your statement is ready",
+      "body": "Log in to view your statement."
+    }
+  ],
+  "train_6": [
+    {
+      "id": 1,
+      "from": "forward@mailrelay.example",
+      "date": "2027-02-02",
+      "subject": "Fwd: Phone screen",
+      "body": "A recruiter from Winterridge will call you for a phone screen on 2027-02-10."
+    },
+    {
+      "id": 2,
+      "from": "deals@travel.example",
+      "date": "2027-02-03",
+      "subject": "Cheap flights",
+      "body": "Book by 2027-02-07 and save 30%."
+    },
+    {
+      "id": 3,
+      "from": "jobs@amberford.example",
+      "date": "2027-02-04",
+      "subject": "Your OA from Amberford",
+      "body": "Your OA link is ready. Please finish it by the date 3 days after this email was sent."
+    },
+    {
+      "id": 4,
+      "from": "school@courses.example",
+      "date": "2027-02-04",
+      "subject": "Interview skills course",
+      "body": "Our paid course starts on 2027-02-09."
+    },
+    {
+      "id": 5,
+      "from": "news@techweekly.example",
+      "date": "2027-02-06",
+      "subject": "Is the coding challenge dead?",
+      "body": "This week we look at how companies hire."
+    }
+  ],
+  "train_7": [
+    {
+      "id": 1,
+      "from": "jobs@winterwick.example",
+      "date": "2027-01-14",
+      "subject": "Application received",
+      "body": "Thank you for applying to Winterwick. We will be in touch."
+    },
+    {
+      "id": 2,
+      "from": "deals@travel.example",
+      "date": "2027-01-14",
+      "subject": "Cheap flights",
+      "body": "Book by 2027-01-20 and save 30%."
+    },
+    {
+      "id": 3,
+      "from": "jobs@stonestead.example",
+      "date": "2027-01-16",
+      "subject": "Interview confirmed",
+      "body": "Your interview with Stonestead is on January 26."
+    },
+    {
+      "id": 4,
+      "from": "jobs@amberford.example",
+      "date": "2027-01-16",
+      "subject": "Interview confirmed",
+      "body": "Your interview with Amberford is on 18 January 2027."
+    },
+    {
+      "id": 5,
+      "from": "jobs@eaglegate.example",
+      "date": "2027-01-16",
+      "subject": "Phone screen",
+      "body": "A recruiter from Eaglegate will call you for a phone screen on January 18."
+    },
+    {
+      "id": 6,
+      "from": "jobs@meadowridge.example",
+      "date": "2027-01-17",
+      "subject": "Interview cancelled",
+      "body": "The Meadowridge role is closed, so your interview on 2027-01-20 is cancelled."
+    },
+    {
+      "id": 7,
+      "from": "jobs@stonestead.example",
+      "date": "2027-01-17",
+      "subject": "Interview rescheduled",
+      "body": "Your Stonestead interview has been moved. The new date is 2027-01-28."
+    },
+    {
+      "id": 8,
+      "from": "jobs@amberford.example",
+      "date": "2027-01-17",
+      "subject": "Interview rescheduled",
+      "body": "Your Amberford interview has been moved. The new date is January 22."
+    },
+    {
+      "id": 9,
+      "from": "school@courses.example",
+      "date": "2027-01-19",
+      "subject": "Interview skills course",
+      "body": "Our paid course starts on 2027-01-23."
+    }
+  ],
+  "train_8": [
+    {
+      "id": 1,
+      "from": "jobs@velvetgate.example",
+      "date": "2027-01-08",
+      "subject": "Your coding assessment",
+      "body": "Please complete the Velvetgate assessment. The deadline is 10 January 2027."
+    },
+    {
+      "id": 2,
+      "from": "jobs@copperworth.example",
+      "date": "2027-01-09",
+      "subject": "Phone screen",
+      "body": "A recruiter from Copperworth will call you for a phone screen on 12 January 2027."
+    },
+    {
+      "id": 3,
+      "from": "jobs@copperworth.example",
+      "date": "2027-01-10",
+      "subject": "Interview rescheduled",
+      "body": "Your Copperworth interview has been moved. The new date is January 15."
+    },
+    {
+      "id": 4,
+      "from": "jobs@stoneridge.example",
+      "date": "2027-01-11",
+      "subject": "Interview confirmed",
+      "body": "Your interview with Stoneridge is on 21 January 2027."
+    },
+    {
+      "id": 5,
+      "from": "school@courses.example",
+      "date": "2027-01-12",
+      "subject": "Interview skills course",
+      "body": "Our paid course starts on 2027-01-20."
+    },
+    {
+      "id": 6,
+      "from": "news@techweekly.example",
+      "date": "2027-01-13",
+      "subject": "Is the coding challenge dead?",
+      "body": "This week we look at how companies hire."
+    },
+    {
+      "id": 7,
+      "from": "jobs@winterwick.example",
+      "date": "2027-01-13",
+      "subject": "Application received",
+      "body": "Thank you for applying to Winterwick. We will be in touch."
+    }
+  ],
+  "train_9": [
+    {
+      "id": 1,
+      "from": "jobs@winterridge.example",
+      "date": "2027-02-26",
+      "subject": "Your OA from Winterridge",
+      "body": "Your OA link is ready. Please finish it by the date 3 days after this email was sent."
+    },
+    {
+      "id": 2,
+      "from": "bank@money.example",
+      "date": "2027-02-27",
+      "subject": "Your statement is ready",
+      "body": "Log in to view your statement."
+    },
+    {
+      "id": 3,
+      "from": "blog@careertips.example",
+      "date": "2027-02-28",
+      "subject": "Ace your next interview",
+      "body": "Read our 10 best interview tips."
+    },
+    {
+      "id": 4,
+      "from": "deals@travel.example",
+      "date": "2027-02-28",
+      "subject": "Cheap flights",
+      "body": "Book by 2027-03-07 and save 30%."
+    },
+    {
+      "id": 5,
+      "from": "school@courses.example",
+      "date": "2027-03-01",
+      "subject": "Interview skills course",
+      "body": "Our paid course starts on 2027-03-03."
+    },
+    {
+      "id": 6,
+      "from": "shop@parcels.example",
+      "date": "2027-03-01",
+      "subject": "Your order has shipped",
+      "body": "It should arrive on 2027-03-05."
+    }
+  ],
+  "train_10": [
+    {
+      "id": 1,
+      "from": "school@courses.example",
+      "date": "2027-01-28",
+      "subject": "Interview skills course",
+      "body": "Our paid course starts on 2027-02-10."
+    },
+    {
+      "id": 2,
+      "from": "forward@mailrelay.example",
+      "date": "2027-01-30",
+      "subject": "Fwd: Interview invitation",
+      "body": "Meadowridge would like to interview you on 2027-02-13."
+    },
+    {
+      "id": 3,
+      "from": "forward@mailrelay.example",
+      "date": "2027-01-30",
+      "subject": "Fwd: Interview confirmed",
+      "body": "Your interview with Stoneridge is on the date 2 days after this email was sent."
+    },
+    {
+      "id": 4,
+      "from": "deals@travel.example",
+      "date": "2027-01-30",
+      "subject": "Cheap flights",
+      "body": "Book by 2027-02-07 and save 30%."
+    },
+    {
+      "id": 5,
+      "from": "news@techweekly.example",
+      "date": "2027-01-31",
+      "subject": "Is the coding challenge dead?",
+      "body": "This week we look at how companies hire."
+    }
+  ],
+  "train_11": [
+    {
+      "id": 1,
+      "from": "jobs@cedarwick.example",
+      "date": "2027-01-06",
+      "subject": "Your coding assessment",
+      "body": "Please complete the Cedarwick assessment. The deadline is 18 January 2027."
+    },
+    {
+      "id": 2,
+      "from": "jobs@silverfield.example",
+      "date": "2027-01-06",
+      "subject": "Interview invitation",
+      "body": "Silverfield would like to interview you on January 10."
+    },
+    {
+      "id": 3,
+      "from": "news@techweekly.example",
+      "date": "2027-01-06",
+      "subject": "Is the coding challenge dead?",
+      "body": "This week we look at how companies hire."
+    },
+    {
+      "id": 4,
+      "from": "school@courses.example",
+      "date": "2027-01-10",
+      "subject": "Interview skills course",
+      "body": "Our paid course starts on 2027-01-13."
+    },
+    {
+      "id": 5,
+      "from": "jobs@cedarford.example",
+      "date": "2027-01-10",
+      "subject": "Application received",
+      "body": "Thank you for applying to Cedarford. We will be in touch."
+    }
+  ],
+  "train_12": [
+    {
+      "id": 1,
+      "from": "jobs@marbleridge.example",
+      "date": "2027-01-19",
+      "subject": "Application received",
+      "body": "Thank you for applying to Marbleridge. We will be in touch."
+    },
+    {
+      "id": 2,
+      "from": "jobs@eagleridge.example",
+      "date": "2027-01-19",
+      "subject": "Your OA from Eagleridge",
+      "body": "Your OA link is ready. Please finish it by 2027-01-28."
+    },
+    {
+      "id": 3,
+      "from": "deals@travel.example",
+      "date": "2027-01-20",
+      "subject": "Cheap flights",
+      "body": "Book by 2027-01-26 and save 30%."
+    },
+    {
+      "id": 4,
+      "from": "jobs@falcongate.example",
+      "date": "2027-01-20",
+      "subject": "Phone screen",
+      "body": "A recruiter from Falcongate will call you for a phone screen on 23 January 2027."
+    },
+    {
+      "id": 5,
+      "from": "bank@money.example",
+      "date": "2027-01-21",
+      "subject": "Your statement is ready",
+      "body": "Log in to view your statement."
+    },
+    {
+      "id": 6,
+      "from": "school@courses.example",
+      "date": "2027-01-22",
+      "subject": "Interview skills course",
+      "body": "Our paid course starts on 2027-01-31."
+    },
+    {
+      "id": 7,
+      "from": "news@techweekly.example",
+      "date": "2027-01-24",
+      "subject": "Is the coding challenge dead?",
+      "body": "This week we look at how companies hire."
+    }
+  ],
+  "train_13": [
+    {
+      "id": 1,
+      "from": "school@courses.example",
+      "date": "2027-02-26",
+      "subject": "Interview skills course",
+      "body": "Our paid course starts on 2027-02-28."
+    },
+    {
+      "id": 2,
+      "from": "jobs@stoneridge.example",
+      "date": "2027-02-28",
+      "subject": "Application received",
+      "body": "Thank you for applying to Stoneridge. We will be in touch."
+    },
+    {
+      "id": 3,
+      "from": "deals@travel.example",
+      "date": "2027-02-28",
+      "subject": "Cheap flights",
+      "body": "Book by 2027-03-12 and save 30%."
+    },
+    {
+      "id": 4,
+      "from": "shop@parcels.example",
+      "date": "2027-02-28",
+      "subject": "Your order has shipped",
+      "body": "It should arrive on 2027-03-09."
+    },
+    {
+      "id": 5,
+      "from": "news@techweekly.example",
+      "date": "2027-02-28",
+      "subject": "Is the coding challenge dead?",
+      "body": "This week we look at how companies hire."
+    },
+    {
+      "id": 6,
+      "from": "forward@mailrelay.example",
+      "date": "2027-03-01",
+      "subject": "Fwd: Phone screen",
+      "body": "A recruiter from Stonewick will call you for a phone screen on March 7."
+    }
+  ],
+  "train_14": [
+    {
+      "id": 1,
+      "from": "jobs@eaglegate.example",
+      "date": "2027-01-26",
+      "subject": "Interview cancelled",
+      "body": "The Eaglegate role is closed, so your interview on 2027-01-29 is cancelled."
+    },
+    {
+      "id": 2,
+      "from": "jobs@harborford.example",
+      "date": "2027-01-26",
+      "subject": "Your application",
+      "body": "Harborford will not be moving forward with your application."
+    },
+    {
+      "id": 3,
+      "from": "deals@travel.example",
+      "date": "2027-01-26",
+      "subject": "Cheap flights",
+      "body": "Book by 2027-02-03 and save 30%."
+    },
+    {
+      "id": 4,
+      "from": "blog@careertips.example",
+      "date": "2027-01-27",
+      "subject": "Ace your next interview",
+      "body": "Read our 10 best interview tips."
+    },
+    {
+      "id": 5,
+      "from": "shop@parcels.example",
+      "date": "2027-01-28",
+      "subject": "Your order has shipped",
+      "body": "It should arrive on 2027-01-31."
+    }
+  ],
+  "train_15": [
+    {
+      "id": 1,
+      "from": "jobs@cedarwick.example",
+      "date": "2027-01-19",
+      "subject": "Your OA from Cedarwick",
+      "body": "Your OA link is ready. Please finish it by the date 2 days after this email was sent."
+    },
+    {
+      "id": 2,
+      "from": "school@courses.example",
+      "date": "2027-01-19",
+      "subject": "Interview skills course",
+      "body": "Our paid course starts on 2027-01-23."
+    },
+    {
+      "id": 3,
+      "from": "deals@travel.example",
+      "date": "2027-01-19",
+      "subject": "Cheap flights",
+      "body": "Book by 2027-01-24 and save 30%."
+    },
+    {
+      "id": 4,
+      "from": "jobs@harborford.example",
+      "date": "2027-01-21",
+      "subject": "Phone screen",
+      "body": "A recruiter from Harborford will call you for a phone screen on 2027-01-30."
+    },
+    {
+      "id": 5,
+      "from": "jobs@eagleford.example",
+      "date": "2027-01-22",
+      "subject": "Interview confirmed",
+      "body": "Your interview with Eagleford is on January 29."
+    },
+    {
+      "id": 6,
+      "from": "shop@parcels.example",
+      "date": "2027-01-22",
+      "subject": "Your order has shipped",
+      "body": "It should arrive on 2027-02-01."
+    },
+    {
+      "id": 7,
+      "from": "news@techweekly.example",
+      "date": "2027-01-24",
+      "subject": "Is the coding challenge dead?",
+      "body": "This week we look at how companies hire."
+    },
+    {
+      "id": 8,
+      "from": "jobs@eaglegate.example",
+      "date": "2027-01-24",
+      "subject": "Your application",
+      "body": "Eaglegate will not be moving forward with your application."
+    }
+  ],
+  "train_16": [
+    {
+      "id": 1,
+      "from": "school@courses.example",
+      "date": "2027-01-12",
+      "subject": "Interview skills course",
+      "body": "Our paid course starts on 2027-01-21."
+    },
+    {
+      "id": 2,
+      "from": "jobs@eaglefield.example",
+      "date": "2027-01-13",
+      "subject": "Your application",
+      "body": "Eaglefield will not be moving forward with your application."
+    },
+    {
+      "id": 3,
+      "from": "jobs@eaglegate.example",
+      "date": "2027-01-14",
+      "subject": "Interview confirmed",
+      "body": "Your interview with Eaglegate is on 28 January 2027."
+    },
+    {
+      "id": 4,
+      "from": "shop@parcels.example",
+      "date": "2027-01-14",
+      "subject": "Your order has shipped",
+      "body": "It should arrive on 2027-01-25."
+    },
+    {
+      "id": 5,
+      "from": "jobs@winterwick.example",
+      "date": "2027-01-14",
+      "subject": "Interview cancelled",
+      "body": "The Winterwick role is closed, so your interview on 2027-01-21 is cancelled."
+    }
+  ],
+  "train_17": [
+    {
+      "id": 1,
+      "from": "jobs@velvetmoor.example",
+      "date": "2027-01-09",
+      "subject": "Application received",
+      "body": "Thank you for applying to Velvetmoor. We will be in touch."
+    },
+    {
+      "id": 2,
+      "from": "bank@money.example",
+      "date": "2027-01-10",
+      "subject": "Your statement is ready",
+      "body": "Log in to view your statement."
+    },
+    {
+      "id": 3,
+      "from": "jobs@silverworth.example",
+      "date": "2027-01-10",
+      "subject": "Your application",
+      "body": "Silverworth will not be moving forward with your application."
+    },
+    {
+      "id": 4,
+      "from": "jobs@cedarwick.example",
+      "date": "2027-01-12",
+      "subject": "Interview invitation",
+      "body": "Cedarwick would like to interview you on the date 13 days after this email was sent."
+    }
+  ],
+  "train_18": [
+    {
+      "id": 1,
+      "from": "jobs@eaglefield.example",
+      "date": "2027-01-09",
+      "subject": "Coding challenge",
+      "body": "Thanks for applying to Eaglefield. Submit your coding challenge by 2027-01-12."
+    },
+    {
+      "id": 2,
+      "from": "jobs@copperworth.example",
+      "date": "2027-01-10",
+      "subject": "Application received",
+      "body": "Thank you for applying to Copperworth. We will be in touch."
+    },
+    {
+      "id": 3,
+      "from": "school@courses.example",
+      "date": "2027-01-10",
+      "subject": "Interview skills course",
+      "body": "Our paid course starts on 2027-01-20."
+    },
+    {
+      "id": 4,
+      "from": "forward@mailrelay.example",
+      "date": "2027-01-11",
+      "subject": "Fwd: Interview confirmed",
+      "body": "Your interview with Silverworth is on 2027-01-16."
+    },
+    {
+      "id": 5,
+      "from": "shop@parcels.example",
+      "date": "2027-01-12",
+      "subject": "Your order has shipped",
+      "body": "It should arrive on 2027-01-22."
+    },
+    {
+      "id": 6,
+      "from": "news@techweekly.example",
+      "date": "2027-01-12",
+      "subject": "Is the coding challenge dead?",
+      "body": "This week we look at how companies hire."
+    }
+  ],
+  "train_19": [
+    {
+      "id": 1,
+      "from": "bank@money.example",
+      "date": "2027-02-06",
+      "subject": "Your statement is ready",
+      "body": "Log in to view your statement."
+    },
+    {
+      "id": 2,
+      "from": "jobs@velvetmoor.example",
+      "date": "2027-02-06",
+      "subject": "Application received",
+      "body": "Thank you for applying to Velvetmoor. We will be in touch."
+    },
+    {
+      "id": 3,
+      "from": "jobs@marblegate.example",
+      "date": "2027-02-06",
+      "subject": "Phone screen",
+      "body": "A recruiter from Marblegate will call you for a phone screen on the date 13 days after this email was sent."
+    },
+    {
+      "id": 4,
+      "from": "jobs@eaglefield.example",
+      "date": "2027-02-08",
+      "subject": "Interview confirmed",
+      "body": "Your interview with Eaglefield is on 11 February 2027."
+    },
+    {
+      "id": 5,
+      "from": "news@techweekly.example",
+      "date": "2027-02-08",
+      "subject": "Is the coding challenge dead?",
+      "body": "This week we look at how companies hire."
+    }
+  ],
+  "train_20": [
+    {
+      "id": 1,
+      "from": "jobs@cedarford.example",
+      "date": "2027-01-30",
+      "subject": "Your coding assessment",
+      "body": "Please complete the Cedarford assessment. The deadline is the date 4 days after this email was sent."
+    },
+    {
+      "id": 2,
+      "from": "deals@travel.example",
+      "date": "2027-01-30",
+      "subject": "Cheap flights",
+      "body": "Book by 2027-02-06 and save 30%."
+    },
+    {
+      "id": 3,
+      "from": "jobs@thunderworth.example",
+      "date": "2027-01-30",
+      "subject": "Application received",
+      "body": "Thank you for applying to Thunderworth. We will be in touch."
+    },
+    {
+      "id": 4,
+      "from": "forward@mailrelay.example",
+      "date": "2027-01-30",
+      "subject": "Fwd: Your coding assessment",
+      "body": "Please complete the Cedarwick assessment. The deadline is February 3."
+    },
+    {
+      "id": 5,
+      "from": "jobs@brightvale.example",
+      "date": "2027-02-01",
+      "subject": "Your coding assessment",
+      "body": "Please complete the Brightvale assessment. The deadline is the date 12 days after this email was sent."
+    },
+    {
+      "id": 6,
+      "from": "blog@careertips.example",
+      "date": "2027-02-02",
+      "subject": "Ace your next interview",
+      "body": "Read our 10 best interview tips."
+    },
+    {
+      "id": 7,
+      "from": "jobs@harborford.example",
+      "date": "2027-02-03",
+      "subject": "Your application",
+      "body": "Harborford will not be moving forward with your application."
+    }
+  ]
+}
