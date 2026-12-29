@@ -1,12 +1,11 @@
 import json
-from model import load_settings,ask
 
+from evaluate import load, score_prompt
+from model import ask, load_settings
 
-def load(path):
-    with open(path) as file:
-        return json.load(file)
+ROUNDS = 3
 
-def propose_prompt(prompt, failures):
+def propose_prompt(prompt, failures,memory):
     question = f"""You improve the instructions of an AI agent that reads email inboxes.
 
 The agent's current instructions:
@@ -14,6 +13,9 @@ The agent's current instructions:
 
 These are runs where the agent failed:
 {json.dumps(failures)}
+
+Earlier attempts and their validation scores. Don't repeat ideas that didn't help:
+{json.dumps(memory)}
 
 First work out why the agent failed. Then write better instructions that fix the causes.
 
@@ -25,8 +27,9 @@ Rules:
 """
     name = load_settings()["STRONG_MODEL"]
     return ask(name, question)
-def collect_failures():
-    results = load("data/train_results.json")
+
+
+def collect_failures(results):    
     inboxes = load("data/train_inboxes.json")
     answers = load("data/train_answers.json")
 
@@ -42,13 +45,42 @@ def collect_failures():
             })
     return failures
 
+def optimize(prompt, model_name):
+    best_prompt = prompt
+    best_score, _ = score_prompt(prompt, "val", model_name)
+    memory = [{"round": 0, "prompt": prompt, "val_score": best_score, "kept": True}]
+
+    for round_number in range(1, ROUNDS + 1):
+        train_score, results = score_prompt(best_prompt, "train", model_name)
+        failures = collect_failures(results)
+        if not failures:
+            print("No train failures left to learn from.")
+            break
+
+        new_prompt = propose_prompt(best_prompt, failures, memory)
+        new_score, _ = score_prompt(new_prompt, "val", model_name)
+
+        kept = new_score > best_score
+
+        if kept:
+            best_prompt = new_prompt
+            best_score = new_score
+
+        memory.append({"round": round_number, "prompt": new_prompt, "val_score": new_score, "kept": kept})
+        print("Round", round_number, "- validation:", new_score, "- kept:", kept)
+
+        with open("data/optimizer_log.json", "w") as file:
+            json.dump(memory, file, indent=2)
+
+    return best_prompt, best_score
+
 
 if __name__ == "__main__":
     with open("prompt.txt") as file:
         prompt = file.read()
 
-    new_prompt = propose_prompt(prompt, collect_failures())
-    print(new_prompt)
+    best_prompt, best_score = optimize(prompt, load_settings()["MODEL"])
 
-    with open("prompt_v2.txt", "w") as file:
-        file.write(new_prompt)
+    with open("best_prompt.txt", "w") as file:
+        file.write(best_prompt)
+    print("Best validation score:", best_score)
