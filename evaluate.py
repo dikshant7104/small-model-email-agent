@@ -10,7 +10,7 @@ MODEL =load_settings()["MODEL"]
 if len(sys.argv) > 1:
     SPLIT = sys.argv[1]
 else:
-    SPLIT = "train"
+    SPLIT = "val"
 
 with open(f"data/{SPLIT}_inboxes.json") as file:
     inboxes = json.load(file)
