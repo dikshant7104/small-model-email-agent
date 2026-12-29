@@ -59,7 +59,7 @@ def send(url, api_key, body, tries=5):
     )
     for attempt in range(tries):
         try:
-            with urllib.request.urlopen(request, timeout=120) as reply:
+            with urllib.request.urlopen(request, timeout=300) as reply:
                 return json.load(reply)
         except urllib.error.HTTPError as error:
             is_busy = error.code == 429 or error.code >= 500
@@ -89,3 +89,20 @@ def make_model(name, prompt):
     model.input_tokens = 0
     model.output_tokens = 0
     return model
+
+
+def ask(name, question):
+    """Ask a model one plain question and return its reply as text."""
+    settings = load_settings()
+    url = settings["BASE_URL"].rstrip("/") + "/chat/completions"
+    body = {
+        "model": name,
+        "messages": [{"role": "user", "content": question}],
+        "max_tokens": 16000,  # a limit, so one reply can't use up the credit
+    }
+    reply = send(url, settings["API_KEY"], body)
+    if not reply.get("choices"):
+        raise SystemExit(f"The server sent no answer: {str(reply.get('error'))[:300]}")
+    usage = reply.get("usage") or {}
+    print("Strong model tokens in and out:", usage.get("prompt_tokens"), usage.get("completion_tokens"))
+    return reply["choices"][0]["message"].get("content") or ""
