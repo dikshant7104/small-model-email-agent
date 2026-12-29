@@ -1,4 +1,5 @@
 import json
+import sys
 
 from agent import run_agent
 from grader import grade
@@ -6,9 +7,11 @@ from model import load_settings, make_model
 
 MODEL =load_settings()["MODEL"]
 
-with open("data/inboxes.json") as file:
+SPLIT = sys.argv[1] 
+
+with open(f"data/{SPLIT}inboxes.json") as file:
     inboxes = json.load(file)
-with open("data/answers.json") as file:
+with open(f"data/{SPLIT}answers.json") as file:
     answers = json.load(file)
 with open("prompt.txt") as file:
     prompt = file.read()
@@ -19,8 +22,6 @@ results = []
 for name, emails in inboxes.items():
     answer, history = run_agent(model, emails)
 
-    # YOUR CODE 1: if answer is None, set passed to False.
-    #              Otherwise, grade it and store the "passed" value in passed.
     if answer is None:
         passed = False
     else:
@@ -29,10 +30,9 @@ for name, emails in inboxes.items():
     results.append({"inbox": name, "passed": passed, "answer": answer, "history": history})
     print(name, "passed" if passed else "FAILED", answer, flush=True)
 
-# YOUR CODE 2: count how many results passed, and store it in correct
 correct = sum(1 for r in results if r["passed"])
 print("Score:", correct, "out of", len(results))
 print("Tokens in and out:", model.input_tokens, model.output_tokens)
 
-with open("results.json", "w") as file:
+with open(f"data/{SPLIT}results.json", "w") as file:
     json.dump(results, file, indent=2)

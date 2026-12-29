@@ -1,6 +1,6 @@
 from tools import search_email, read_email
 
-def run_agent(model,emails,max_steps=10):
+def run_agent(model,emails,max_steps=15):
     history = []
     for step in range(max_steps):
         action = model(history)
