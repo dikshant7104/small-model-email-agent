@@ -50,3 +50,5 @@ def test_every_inbox_has_an_answer_with_real_dates():
     for items in answers.values():
         for item in items:
             date.fromisoformat(item["date"])
+def test_wrong_answer_is_false():
+    assert grade([], KEY)["passed"] is False

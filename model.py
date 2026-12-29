@@ -50,7 +50,7 @@ def parse_action(text):
     return action
 
 
-def send(url, api_key, body, tries=5):
+def send(url, api_key, body, timeout=60, tries=5):
     """Send one request, waiting and retrying if the server is busy."""
     request = urllib.request.Request(
         url,
@@ -59,7 +59,7 @@ def send(url, api_key, body, tries=5):
     )
     for attempt in range(tries):
         try:
-            with urllib.request.urlopen(request, timeout=300) as reply:
+            with urllib.request.urlopen(request, timeout=timeout) as reply:
                 return json.load(reply)
         except urllib.error.HTTPError as error:
             is_busy = error.code == 429 or error.code >= 500
@@ -69,6 +69,10 @@ def send(url, api_key, body, tries=5):
             wait = 5 * 2 ** attempt
             print(f"  The model is busy ({error.code}), trying again in {wait} seconds...", flush=True)
             time.sleep(wait)
+        except (urllib.error.URLError, TimeoutError) as error:
+            if attempt == tries - 1:
+                raise SystemExit(f"Could not reach the server: {error}")
+            print("  No reply in time, asking again...", flush=True)
 
 
 def make_model(name, prompt):
@@ -100,7 +104,7 @@ def ask(name, question):
         "messages": [{"role": "user", "content": question}],
         "max_tokens": 16000,  # a limit, so one reply can't use up the credit
     }
-    reply = send(url, settings["API_KEY"], body)
+    reply = send(url, settings["API_KEY"], body, timeout=300)
     if not reply.get("choices"):
         raise SystemExit(f"The server sent no answer: {str(reply.get('error'))[:300]}")
     usage = reply.get("usage") or {}
