@@ -2,9 +2,9 @@ import json
 
 from agent import run_agent
 from grader import grade
-from model import make_model
+from model import make_model, load_settings
 
-MODEL = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+MODEL =load_settings()["MODEL"]
 INBOX = "inbox_1"
 
 with open("data/inboxes.json") as file:

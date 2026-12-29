@@ -1,0 +1,169 @@
+[
+  {
+    "inbox": "inbox_1",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Northwind",
+        "type": "interview",
+        "date": "2026-12-14"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 1,
+            "subject": "Interview invitation"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "read_email",
+          "input": 1
+        },
+        "response": {
+          "from": "jobs@northwind.example",
+          "date": "2026-12-07",
+          "subject": "Interview invitation",
+          "body": "We would like to interview you on 2026-12-14 at 10:00."
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "inbox_2",
+    "passed": false,
+    "answer": [
+      {
+        "company": "GreenLeaf",
+        "type": "interview",
+        "date": "2026-12-16"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 2,
+            "subject": "Interview confirmed"
+          },
+          {
+            "id": 3,
+            "subject": "Ace your next interview"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "read_email",
+          "input": 2
+        },
+        "response": {
+          "from": "hr@greenleaf.example",
+          "date": "2026-12-08",
+          "subject": "Interview confirmed",
+          "body": "Your GreenLeaf interview is on 16 December 2026."
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "inbox_3",
+    "passed": false,
+    "answer": [],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": []
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      }
+    ]
+  },
+  {
+    "inbox": "inbox_4",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Silverline",
+        "type": "interview",
+        "date": "2026-12-18"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 1,
+            "subject": "Fwd: Next steps"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "read_email",
+          "input": 1
+        },
+        "response": {
+          "from": "forward@mailrelay.example",
+          "date": "2026-12-09",
+          "subject": "Fwd: Next steps",
+          "body": "Can you join an interview on 2026-12-18? Originally sent by: hiring@silverline.example (Silverline)"
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "inbox_5",
+    "passed": true,
+    "answer": [],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": []
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      }
+    ]
+  }
+]
