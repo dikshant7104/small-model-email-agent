@@ -81,7 +81,7 @@ def make_model(name, prompt):
     url = settings["BASE_URL"].rstrip("/") + "/chat/completions"
 
     def model(history):
-        body = {"model": name, "messages": build_messages(prompt, history)}
+        body = {"model": name, "messages": build_messages(prompt, history), "max_tokens": 8000}
         reply = send(url, settings["API_KEY"], body)
         if not reply.get("choices"):
             raise SystemExit(f"The server sent no answer: {str(reply.get('error'))[:300]}")

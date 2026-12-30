@@ -28,7 +28,7 @@ def score_prompt(prompt, split, model_name):
         print(name, "passed" if passed else "FAILED", flush=True)
         return {"inbox": name, "passed": passed, "answer": answer, "history": history}
 
-    with ThreadPoolExecutor(max_workers=5) as pool:
+    with ThreadPoolExecutor(max_workers=2) as pool:
         results = list(pool.map(run_one, inboxes))
 
     correct = sum(1 for result in results if result["passed"])
@@ -38,13 +38,15 @@ def score_prompt(prompt, split, model_name):
 
 if __name__ == "__main__":
     split = sys.argv[1] if len(sys.argv) > 1 else "val"
-    prompt_name = sys.argv[2] if len(sys.argv) > 2 else "prompt_v2"
+    prompt_name = sys.argv[2] if len(sys.argv) > 2 else "best_prompt"
+    model_name = sys.argv[3] if len(sys.argv) > 3 else load_settings()["MODEL"]
+    short_name = model_name.split("/")[-1]
 
     with open(f"{prompt_name}.txt") as file:
         prompt = file.read()
 
-    correct, results = score_prompt(prompt, split, load_settings()["MODEL"])
-    print(prompt_name, "on", split, "- score:", correct, "out of", len(results))
+    correct, results = score_prompt(prompt, split, model_name)
+    print(short_name, "with", prompt_name, "on", split, "- score:", correct, "out of", len(results))
 
-    with open(f"data/{split}_{prompt_name}_results.json", "w") as file:
+    with open(f"data/{split}_{prompt_name}_{short_name}_results.json", "w") as file:
         json.dump(results, file, indent=2)
