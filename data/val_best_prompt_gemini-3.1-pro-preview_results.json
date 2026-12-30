@@ -1,0 +1,2841 @@
+[
+  {
+    "inbox": "val_1",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Amberfield",
+        "type": "assessment",
+        "date": "2027-02-17"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 1,
+            "subject": "Ace your next interview"
+          },
+          {
+            "id": 4,
+            "subject": "Interview cancelled"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": [
+          {
+            "id": 2,
+            "subject": "Your coding assessment"
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": []
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": []
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": []
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": [
+          {
+            "id": 5,
+            "subject": "Is the coding challenge dead?"
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 1
+        },
+        "response": {
+          "from": "blog@careertips.example",
+          "date": "2027-02-02",
+          "subject": "Ace your next interview",
+          "body": "Read our 10 best interview tips."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "read_email",
+          "input": 2
+        },
+        "response": {
+          "from": "jobs@amberfield.example",
+          "date": "2027-02-04",
+          "subject": "Your coding assessment",
+          "body": "Please complete the Amberfield assessment. The deadline is February 17."
+        }
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "read_email",
+          "input": 4
+        },
+        "response": {
+          "from": "jobs@falconstead.example",
+          "date": "2027-02-05",
+          "subject": "Interview cancelled",
+          "body": "The Falconstead role is closed, so your interview on 2027-02-19 is cancelled."
+        }
+      },
+      {
+        "step": 11,
+        "action": {
+          "tool": "read_email",
+          "input": 5
+        },
+        "response": {
+          "from": "news@techweekly.example",
+          "date": "2027-02-07",
+          "subject": "Is the coding challenge dead?",
+          "body": "This week we look at how companies hire."
+        }
+      },
+      {
+        "step": 12,
+        "action": {
+          "tool": "search_email",
+          "input": "schedule"
+        },
+        "response": []
+      },
+      {
+        "step": 13,
+        "action": {
+          "tool": "search_email",
+          "input": "invite"
+        },
+        "response": []
+      }
+    ]
+  },
+  {
+    "inbox": "val_2",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Summerbrook",
+        "type": "interview",
+        "date": "2027-01-07"
+      },
+      {
+        "company": "Eagleworth",
+        "type": "interview",
+        "date": "2027-01-15"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 1,
+            "subject": "Interview confirmed"
+          },
+          {
+            "id": 3,
+            "subject": "Fwd: Interview confirmed"
+          },
+          {
+            "id": 4,
+            "subject": "Interview rescheduled"
+          },
+          {
+            "id": 5,
+            "subject": "Interview cancelled"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "read_email",
+          "input": 1
+        },
+        "response": {
+          "from": "jobs@summerbrook.example",
+          "date": "2027-01-04",
+          "subject": "Interview confirmed",
+          "body": "Your interview with Summerbrook is on January 7."
+        }
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "read_email",
+          "input": 3
+        },
+        "response": {
+          "from": "forward@mailrelay.example",
+          "date": "2027-01-05",
+          "subject": "Fwd: Interview confirmed",
+          "body": "Your interview with Eagleworth is on the date 5 days after this email was sent."
+        }
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "read_email",
+          "input": 4
+        },
+        "response": {
+          "from": "forward@mailrelay.example",
+          "date": "2027-01-06",
+          "subject": "Interview rescheduled",
+          "body": "Your Eagleworth interview has been moved. The new date is January 15."
+        }
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "read_email",
+          "input": 5
+        },
+        "response": {
+          "from": "jobs@harborridge.example",
+          "date": "2027-01-07",
+          "subject": "Interview cancelled",
+          "body": "The Harborridge role is closed, so your interview on 2027-01-18 is cancelled."
+        }
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": []
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": []
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": []
+      },
+      {
+        "step": 11,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": [
+          {
+            "id": 6,
+            "subject": "Is the coding challenge dead?"
+          }
+        ]
+      },
+      {
+        "step": 12,
+        "action": {
+          "tool": "read_email",
+          "input": 6
+        },
+        "response": {
+          "from": "news@techweekly.example",
+          "date": "2027-01-09",
+          "subject": "Is the coding challenge dead?",
+          "body": "This week we look at how companies hire."
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "val_3",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Copperstead",
+        "type": "interview",
+        "date": "2027-02-16"
+      },
+      {
+        "company": "Falconfield",
+        "type": "interview",
+        "date": "2027-02-20"
+      },
+      {
+        "company": "Marblebrook",
+        "type": "interview",
+        "date": "2027-02-18"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 2,
+            "subject": "Interview invitation"
+          },
+          {
+            "id": 3,
+            "subject": "Interview invitation"
+          },
+          {
+            "id": 6,
+            "subject": "Ace your next interview"
+          },
+          {
+            "id": 7,
+            "subject": "Interview rescheduled"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": [
+          {
+            "id": 4,
+            "subject": "Phone screen"
+          }
+        ]
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": [
+          {
+            "id": 4,
+            "subject": "Phone screen"
+          }
+        ]
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": []
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": []
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 2
+        },
+        "response": {
+          "from": "jobs@copperstead.example",
+          "date": "2027-02-10",
+          "subject": "Interview invitation",
+          "body": "Copperstead would like to interview you on 16 February 2027."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "read_email",
+          "input": 3
+        },
+        "response": {
+          "from": "jobs@falconfield.example",
+          "date": "2027-02-12",
+          "subject": "Interview invitation",
+          "body": "Falconfield would like to interview you on the date 5 days after this email was sent."
+        }
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "read_email",
+          "input": 4
+        },
+        "response": {
+          "from": "jobs@marblebrook.example",
+          "date": "2027-02-13",
+          "subject": "Phone screen",
+          "body": "A recruiter from Marblebrook will call you for a phone screen on 2027-02-18."
+        }
+      },
+      {
+        "step": 11,
+        "action": {
+          "tool": "read_email",
+          "input": 7
+        },
+        "response": {
+          "from": "jobs@falconfield.example",
+          "date": "2027-02-13",
+          "subject": "Interview rescheduled",
+          "body": "Your Falconfield interview has been moved. The new date is 20 February 2027."
+        }
+      },
+      {
+        "step": 12,
+        "action": {
+          "tool": "read_email",
+          "input": 6
+        },
+        "response": {
+          "from": "blog@careertips.example",
+          "date": "2027-02-13",
+          "subject": "Ace your next interview",
+          "body": "Read our 10 best interview tips."
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "val_4",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Eaglemoor",
+        "type": "interview",
+        "date": "2027-01-26"
+      },
+      {
+        "company": "Crystalvale",
+        "type": "interview",
+        "date": "2027-01-27"
+      },
+      {
+        "company": "Marblemoor",
+        "type": "interview",
+        "date": "2027-02-03"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 3,
+            "subject": "Fwd: Interview invitation"
+          },
+          {
+            "id": 4,
+            "subject": "Interview skills course"
+          },
+          {
+            "id": 5,
+            "subject": "Fwd: Interview invitation"
+          },
+          {
+            "id": 6,
+            "subject": "Ace your next interview"
+          },
+          {
+            "id": 7,
+            "subject": "Interview rescheduled"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": [
+          {
+            "id": 2,
+            "subject": "Phone screen"
+          }
+        ]
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": [
+          {
+            "id": 2,
+            "subject": "Phone screen"
+          }
+        ]
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": []
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "read_email",
+          "input": 2
+        },
+        "response": {
+          "from": "jobs@eaglemoor.example",
+          "date": "2027-01-18",
+          "subject": "Phone screen",
+          "body": "A recruiter from Eaglemoor will call you for a phone screen on January 26."
+        }
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 3
+        },
+        "response": {
+          "from": "forward@mailrelay.example",
+          "date": "2027-01-19",
+          "subject": "Fwd: Interview invitation",
+          "body": "Crystalvale would like to interview you on January 27."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "read_email",
+          "input": 5
+        },
+        "response": {
+          "from": "forward@mailrelay.example",
+          "date": "2027-01-20",
+          "subject": "Fwd: Interview invitation",
+          "body": "Marblemoor would like to interview you on the date 10 days after this email was sent."
+        }
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "read_email",
+          "input": 7
+        },
+        "response": {
+          "from": "forward@mailrelay.example",
+          "date": "2027-01-21",
+          "subject": "Interview rescheduled",
+          "body": "Your Marblemoor interview has been moved. The new date is 3 February 2027."
+        }
+      },
+      {
+        "step": 11,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": []
+      }
+    ]
+  },
+  {
+    "inbox": "val_5",
+    "passed": true,
+    "answer": [],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 1,
+            "subject": "Ace your next interview"
+          },
+          {
+            "id": 2,
+            "subject": "Interview cancelled"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": []
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": []
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": []
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": []
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 1
+        },
+        "response": {
+          "from": "blog@careertips.example",
+          "date": "2027-03-03",
+          "subject": "Ace your next interview",
+          "body": "Read our 10 best interview tips."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "read_email",
+          "input": 2
+        },
+        "response": {
+          "from": "jobs@silvermoor.example",
+          "date": "2027-03-05",
+          "subject": "Interview cancelled",
+          "body": "The Silvermoor role is closed, so your interview on 2027-03-08 is cancelled."
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "val_6",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Copperfield",
+        "type": "assessment",
+        "date": "2027-01-19"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 2,
+            "subject": "Interview skills course"
+          },
+          {
+            "id": 3,
+            "subject": "Interview cancelled"
+          },
+          {
+            "id": 4,
+            "subject": "Ace your next interview"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "read_email",
+          "input": 3
+        },
+        "response": {
+          "from": "jobs@meadowgate.example",
+          "date": "2027-01-18",
+          "subject": "Interview cancelled",
+          "body": "The Meadowgate role is closed, so your interview on 2027-02-01 is cancelled."
+        }
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": []
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": []
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": [
+          {
+            "id": 1,
+            "subject": "Your OA from Copperfield"
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 1
+        },
+        "response": {
+          "from": "jobs@copperfield.example",
+          "date": "2027-01-15",
+          "subject": "Your OA from Copperfield",
+          "body": "Your OA link is ready. Please finish it by 2027-01-19."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": []
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "read_email",
+          "input": 2
+        },
+        "response": {
+          "from": "school@courses.example",
+          "date": "2027-01-16",
+          "subject": "Interview skills course",
+          "body": "Our paid course starts on 2027-01-19."
+        }
+      },
+      {
+        "step": 11,
+        "action": {
+          "tool": "read_email",
+          "input": 4
+        },
+        "response": {
+          "from": "blog@careertips.example",
+          "date": "2027-01-18",
+          "subject": "Ace your next interview",
+          "body": "Read our 10 best interview tips."
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "val_7",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Riverwick",
+        "type": "assessment",
+        "date": "2027-03-02"
+      },
+      {
+        "company": "Meadowgate",
+        "type": "interview",
+        "date": "2027-03-16"
+      },
+      {
+        "company": "Harborbrook",
+        "type": "assessment",
+        "date": "2027-03-14"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 2,
+            "subject": "Interview skills course"
+          },
+          {
+            "id": 3,
+            "subject": "Interview cancelled"
+          },
+          {
+            "id": 7,
+            "subject": "Interview invitation"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": []
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": []
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": [
+          {
+            "id": 1,
+            "subject": "Next step: online test"
+          }
+        ]
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": []
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": [
+          {
+            "id": 6,
+            "subject": "Coding challenge"
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 1
+        },
+        "response": {
+          "from": "jobs@riverwick.example",
+          "date": "2027-02-26",
+          "subject": "Next step: online test",
+          "body": "Riverwick invites you to take an online test. It closes on 2 March 2027."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "read_email",
+          "input": 3
+        },
+        "response": {
+          "from": "jobs@harborridge.example",
+          "date": "2027-02-27",
+          "subject": "Interview cancelled",
+          "body": "The Harborridge role is closed, so your interview on 2027-03-01 is cancelled."
+        }
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "read_email",
+          "input": 2
+        },
+        "response": {
+          "from": "school@courses.example",
+          "date": "2027-02-26",
+          "subject": "Interview skills course",
+          "body": "Our paid course starts on 2027-03-09."
+        }
+      },
+      {
+        "step": 11,
+        "action": {
+          "tool": "read_email",
+          "input": 7
+        },
+        "response": {
+          "from": "jobs@meadowgate.example",
+          "date": "2027-03-02",
+          "subject": "Interview invitation",
+          "body": "Meadowgate would like to interview you on 2027-03-16."
+        }
+      },
+      {
+        "step": 12,
+        "action": {
+          "tool": "read_email",
+          "input": 6
+        },
+        "response": {
+          "from": "jobs@harborbrook.example",
+          "date": "2027-03-02",
+          "subject": "Coding challenge",
+          "body": "Thanks for applying to Harborbrook. Submit your coding challenge by March 14."
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "val_8",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Summervale",
+        "type": "interview",
+        "date": "2027-03-14"
+      },
+      {
+        "company": "Crystalworth",
+        "type": "assessment",
+        "date": "2027-03-11"
+      },
+      {
+        "company": "Eaglewick",
+        "type": "assessment",
+        "date": "2027-03-01"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 4,
+            "subject": "Interview skills course"
+          },
+          {
+            "id": 6,
+            "subject": "Fwd: Interview invitation"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": [
+          {
+            "id": 7,
+            "subject": "Fwd: Your coding assessment"
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": []
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": []
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": [
+          {
+            "id": 1,
+            "subject": "Fwd: Your OA from Eaglewick"
+          }
+        ]
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": []
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 6
+        },
+        "response": {
+          "from": "forward@mailrelay.example",
+          "date": "2027-02-28",
+          "subject": "Fwd: Interview invitation",
+          "body": "Summervale would like to interview you on 2027-03-14."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "read_email",
+          "input": 7
+        },
+        "response": {
+          "from": "forward@mailrelay.example",
+          "date": "2027-03-01",
+          "subject": "Fwd: Your coding assessment",
+          "body": "Please complete the Crystalworth assessment. The deadline is 2027-03-11."
+        }
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "read_email",
+          "input": 1
+        },
+        "response": {
+          "from": "forward@mailrelay.example",
+          "date": "2027-02-26",
+          "subject": "Fwd: Your OA from Eaglewick",
+          "body": "Your OA link is ready. Please finish it by 2027-03-01."
+        }
+      },
+      {
+        "step": 11,
+        "action": {
+          "tool": "search_email",
+          "input": "Summervale"
+        },
+        "response": [
+          {
+            "id": 6,
+            "subject": "Fwd: Interview invitation"
+          }
+        ]
+      },
+      {
+        "step": 12,
+        "action": {
+          "tool": "search_email",
+          "input": "Crystalworth"
+        },
+        "response": [
+          {
+            "id": 7,
+            "subject": "Fwd: Your coding assessment"
+          }
+        ]
+      },
+      {
+        "step": 13,
+        "action": {
+          "tool": "search_email",
+          "input": "Eaglewick"
+        },
+        "response": [
+          {
+            "id": 1,
+            "subject": "Fwd: Your OA from Eaglewick"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "inbox": "val_9",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Cedarmoor",
+        "type": "interview",
+        "date": "2027-01-31"
+      },
+      {
+        "company": "Meadowfield",
+        "type": "interview",
+        "date": "2027-01-30"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 1,
+            "subject": "Interview confirmed"
+          },
+          {
+            "id": 2,
+            "subject": "Interview confirmed"
+          },
+          {
+            "id": 6,
+            "subject": "Interview cancelled"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": []
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": []
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": []
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": [
+          {
+            "id": 5,
+            "subject": "Is the coding challenge dead?"
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 1
+        },
+        "response": {
+          "from": "jobs@cedarmoor.example",
+          "date": "2027-01-17",
+          "subject": "Interview confirmed",
+          "body": "Your interview with Cedarmoor is on 2027-01-31."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "read_email",
+          "input": 2
+        },
+        "response": {
+          "from": "jobs@meadowfield.example",
+          "date": "2027-01-18",
+          "subject": "Interview confirmed",
+          "body": "Your interview with Meadowfield is on January 30."
+        }
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "read_email",
+          "input": 6
+        },
+        "response": {
+          "from": "jobs@summerbrook.example",
+          "date": "2027-01-22",
+          "subject": "Interview cancelled",
+          "body": "The Summerbrook role is closed, so your interview on 2027-01-30 is cancelled."
+        }
+      },
+      {
+        "step": 11,
+        "action": {
+          "tool": "read_email",
+          "input": 5
+        },
+        "response": {
+          "from": "news@techweekly.example",
+          "date": "2027-01-22",
+          "subject": "Is the coding challenge dead?",
+          "body": "This week we look at how companies hire."
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "val_10",
+    "passed": true,
+    "answer": [],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 2,
+            "subject": "Interview cancelled"
+          },
+          {
+            "id": 5,
+            "subject": "Ace your next interview"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": []
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": []
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": [
+          {
+            "id": 4,
+            "subject": "Is the coding challenge dead?"
+          }
+        ]
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": []
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 2
+        },
+        "response": {
+          "from": "jobs@willowbrook.example",
+          "date": "2027-02-04",
+          "subject": "Interview cancelled",
+          "body": "The Willowbrook role is closed, so your interview on 2027-02-12 is cancelled."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "read_email",
+          "input": 4
+        },
+        "response": {
+          "from": "news@techweekly.example",
+          "date": "2027-02-05",
+          "subject": "Is the coding challenge dead?",
+          "body": "This week we look at how companies hire."
+        }
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "read_email",
+          "input": 5
+        },
+        "response": {
+          "from": "blog@careertips.example",
+          "date": "2027-02-05",
+          "subject": "Ace your next interview",
+          "body": "Read our 10 best interview tips."
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "val_11",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Falconworth",
+        "type": "assessment",
+        "date": "2027-01-12"
+      },
+      {
+        "company": "Stonebrook",
+        "type": "interview",
+        "date": "2027-01-17"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 2,
+            "subject": "Fwd: Interview invitation"
+          },
+          {
+            "id": 3,
+            "subject": "Interview rescheduled"
+          },
+          {
+            "id": 4,
+            "subject": "Ace your next interview"
+          },
+          {
+            "id": 5,
+            "subject": "Interview skills course"
+          },
+          {
+            "id": 7,
+            "subject": "Interview cancelled"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": []
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": []
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": []
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "read_email",
+          "input": 2
+        },
+        "response": {
+          "from": "forward@mailrelay.example",
+          "date": "2027-01-05",
+          "subject": "Fwd: Interview invitation",
+          "body": "Stonebrook would like to interview you on 2027-01-14."
+        }
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 3
+        },
+        "response": {
+          "from": "forward@mailrelay.example",
+          "date": "2027-01-06",
+          "subject": "Interview rescheduled",
+          "body": "Your Stonebrook interview has been moved. The new date is the date 11 days after this email was sent."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "read_email",
+          "input": 7
+        },
+        "response": {
+          "from": "jobs@meadowgate.example",
+          "date": "2027-01-09",
+          "subject": "Interview cancelled",
+          "body": "The Meadowgate role is closed, so your interview on 2027-01-20 is cancelled."
+        }
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": [
+          {
+            "id": 1,
+            "subject": "Fwd: Your OA from Falconworth"
+          }
+        ]
+      },
+      {
+        "step": 11,
+        "action": {
+          "tool": "read_email",
+          "input": 1
+        },
+        "response": {
+          "from": "forward@mailrelay.example",
+          "date": "2027-01-05",
+          "subject": "Fwd: Your OA from Falconworth",
+          "body": "Your OA link is ready. Please finish it by the date 7 days after this email was sent."
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "val_12",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Riverbrook",
+        "type": "assessment",
+        "date": "2027-02-23"
+      },
+      {
+        "company": "Cedarbrook",
+        "type": "interview",
+        "date": "2027-02-18"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 2,
+            "subject": "Interview skills course"
+          },
+          {
+            "id": 5,
+            "subject": "Interview invitation"
+          },
+          {
+            "id": 6,
+            "subject": "Interview rescheduled"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": [
+          {
+            "id": 4,
+            "subject": "Your coding assessment"
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": []
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": []
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": []
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": [
+          {
+            "id": 1,
+            "subject": "Is the coding challenge dead?"
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 1
+        },
+        "response": {
+          "from": "news@techweekly.example",
+          "date": "2027-02-08",
+          "subject": "Is the coding challenge dead?",
+          "body": "This week we look at how companies hire."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "read_email",
+          "input": 2
+        },
+        "response": {
+          "from": "school@courses.example",
+          "date": "2027-02-09",
+          "subject": "Interview skills course",
+          "body": "Our paid course starts on 2027-02-14."
+        }
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "read_email",
+          "input": 4
+        },
+        "response": {
+          "from": "jobs@riverbrook.example",
+          "date": "2027-02-10",
+          "subject": "Your coding assessment",
+          "body": "Please complete the Riverbrook assessment. The deadline is 2027-02-23."
+        }
+      },
+      {
+        "step": 11,
+        "action": {
+          "tool": "read_email",
+          "input": 5
+        },
+        "response": {
+          "from": "jobs@cedarbrook.example",
+          "date": "2027-02-10",
+          "subject": "Interview invitation",
+          "body": "Cedarbrook would like to interview you on the date 5 days after this email was sent."
+        }
+      },
+      {
+        "step": 12,
+        "action": {
+          "tool": "read_email",
+          "input": 6
+        },
+        "response": {
+          "from": "jobs@cedarbrook.example",
+          "date": "2027-02-11",
+          "subject": "Interview rescheduled",
+          "body": "Your Cedarbrook interview has been moved. The new date is 2027-02-18."
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "val_13",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Riverwick",
+        "type": "assessment",
+        "date": "2027-02-21"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 4,
+            "subject": "Interview skills course"
+          },
+          {
+            "id": 5,
+            "subject": "Interview cancelled"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": []
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": []
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": [
+          {
+            "id": 1,
+            "subject": "Fwd: Your OA from Riverwick"
+          }
+        ]
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": []
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 1
+        },
+        "response": {
+          "from": "forward@mailrelay.example",
+          "date": "2027-02-17",
+          "subject": "Fwd: Your OA from Riverwick",
+          "body": "Your OA link is ready. Please finish it by February 21."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "read_email",
+          "input": 5
+        },
+        "response": {
+          "from": "jobs@eaglemoor.example",
+          "date": "2027-02-21",
+          "subject": "Interview cancelled",
+          "body": "The Eaglemoor role is closed, so your interview on 2027-02-23 is cancelled."
+        }
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "read_email",
+          "input": 4
+        },
+        "response": {
+          "from": "school@courses.example",
+          "date": "2027-02-21",
+          "subject": "Interview skills course",
+          "body": "Our paid course starts on 2027-03-05."
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "val_14",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Cedarmoor",
+        "type": "interview",
+        "date": "2027-02-23"
+      },
+      {
+        "company": "Willowwick",
+        "type": "interview",
+        "date": "2027-02-17"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 2,
+            "subject": "Interview invitation"
+          },
+          {
+            "id": 3,
+            "subject": "Interview skills course"
+          },
+          {
+            "id": 4,
+            "subject": "Interview invitation"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": []
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": []
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": []
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": []
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 2
+        },
+        "response": {
+          "from": "jobs@cedarmoor.example",
+          "date": "2027-02-10",
+          "subject": "Interview invitation",
+          "body": "Cedarmoor would like to interview you on 2027-02-23."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "read_email",
+          "input": 4
+        },
+        "response": {
+          "from": "jobs@willowwick.example",
+          "date": "2027-02-13",
+          "subject": "Interview invitation",
+          "body": "Willowwick would like to interview you on February 17."
+        }
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "read_email",
+          "input": 3
+        },
+        "response": {
+          "from": "school@courses.example",
+          "date": "2027-02-13",
+          "subject": "Interview skills course",
+          "body": "Our paid course starts on 2027-02-25."
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "val_15",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Marbleford",
+        "type": "interview",
+        "date": "2027-01-20"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 1,
+            "subject": "Interview skills course"
+          },
+          {
+            "id": 2,
+            "subject": "Interview confirmed"
+          },
+          {
+            "id": 4,
+            "subject": "Ace your next interview"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": []
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": []
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": []
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": []
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 2
+        },
+        "response": {
+          "from": "jobs@marbleford.example",
+          "date": "2027-01-13",
+          "subject": "Interview confirmed",
+          "body": "Your interview with Marbleford is on the date 7 days after this email was sent."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "read_email",
+          "input": 1
+        },
+        "response": {
+          "from": "school@courses.example",
+          "date": "2027-01-13",
+          "subject": "Interview skills course",
+          "body": "Our paid course starts on 2027-01-24."
+        }
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "read_email",
+          "input": 4
+        },
+        "response": {
+          "from": "blog@careertips.example",
+          "date": "2027-01-15",
+          "subject": "Ace your next interview",
+          "body": "Read our 10 best interview tips."
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "val_16",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Crystalworth",
+        "type": "interview",
+        "date": "2027-02-25"
+      },
+      {
+        "company": "Riverwick",
+        "type": "assessment",
+        "date": "2027-03-04"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 3,
+            "subject": "Interview skills course"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": [
+          {
+            "id": 4,
+            "subject": "Fwd: Phone screen"
+          }
+        ]
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "read_email",
+          "input": 4
+        },
+        "response": {
+          "from": "forward@mailrelay.example",
+          "date": "2027-02-19",
+          "subject": "Fwd: Phone screen",
+          "body": "A recruiter from Crystalworth will call you for a phone screen on 2027-02-25."
+        }
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": [
+          {
+            "id": 4,
+            "subject": "Fwd: Phone screen"
+          }
+        ]
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": [
+          {
+            "id": 5,
+            "subject": "Your OA from Riverwick"
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 5
+        },
+        "response": {
+          "from": "jobs@riverwick.example",
+          "date": "2027-02-21",
+          "subject": "Your OA from Riverwick",
+          "body": "Your OA link is ready. Please finish it by March 4."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": [
+          {
+            "id": 7,
+            "subject": "Is the coding challenge dead?"
+          }
+        ]
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "read_email",
+          "input": 7
+        },
+        "response": {
+          "from": "news@techweekly.example",
+          "date": "2027-02-23",
+          "subject": "Is the coding challenge dead?",
+          "body": "This week we look at how companies hire."
+        }
+      },
+      {
+        "step": 11,
+        "action": {
+          "tool": "read_email",
+          "input": 3
+        },
+        "response": {
+          "from": "school@courses.example",
+          "date": "2027-02-18",
+          "subject": "Interview skills course",
+          "body": "Our paid course starts on 2027-03-02."
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "val_17",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Riverwick",
+        "type": "assessment",
+        "date": "2027-02-07"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 4,
+            "subject": "Interview cancelled"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "read_email",
+          "input": 4
+        },
+        "response": {
+          "from": "jobs@mapleridge.example",
+          "date": "2027-02-05",
+          "subject": "Interview cancelled",
+          "body": "The Mapleridge role is closed, so your interview on 2027-02-15 is cancelled."
+        }
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": []
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": []
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": [
+          {
+            "id": 3,
+            "subject": "Your OA from Riverwick"
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 3
+        },
+        "response": {
+          "from": "jobs@riverwick.example",
+          "date": "2027-02-03",
+          "subject": "Your OA from Riverwick",
+          "body": "Your OA link is ready. Please finish it by 2027-02-07."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": []
+      }
+    ]
+  },
+  {
+    "inbox": "val_18",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Marbleford",
+        "type": "assessment",
+        "date": "2027-02-15"
+      },
+      {
+        "company": "Falconstead",
+        "type": "assessment",
+        "date": "2027-02-08"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 1,
+            "subject": "Interview skills course"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": [
+          {
+            "id": 2,
+            "subject": "Fwd: Your coding assessment"
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": []
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": []
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": [
+          {
+            "id": 3,
+            "subject": "Next step: online test"
+          }
+        ]
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": []
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": []
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 1
+        },
+        "response": {
+          "from": "school@courses.example",
+          "date": "2027-02-02",
+          "subject": "Interview skills course",
+          "body": "Our paid course starts on 2027-02-14."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "read_email",
+          "input": 2
+        },
+        "response": {
+          "from": "forward@mailrelay.example",
+          "date": "2027-02-03",
+          "subject": "Fwd: Your coding assessment",
+          "body": "Please complete the Marbleford assessment. The deadline is 2027-02-15."
+        }
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "read_email",
+          "input": 3
+        },
+        "response": {
+          "from": "jobs@falconstead.example",
+          "date": "2027-02-03",
+          "subject": "Next step: online test",
+          "body": "Falconstead invites you to take an online test. It closes on February 8."
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "val_19",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Silvermoor",
+        "type": "interview",
+        "date": "2027-02-15"
+      },
+      {
+        "company": "Graniteridge",
+        "type": "assessment",
+        "date": "2027-02-15"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 4,
+            "subject": "Fwd: Interview invitation"
+          },
+          {
+            "id": 6,
+            "subject": "Interview skills course"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": []
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": []
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": []
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": [
+          {
+            "id": 3,
+            "subject": "Coding challenge"
+          },
+          {
+            "id": 7,
+            "subject": "Is the coding challenge dead?"
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 4
+        },
+        "response": {
+          "from": "forward@mailrelay.example",
+          "date": "2027-02-04",
+          "subject": "Fwd: Interview invitation",
+          "body": "Silvermoor would like to interview you on the date 11 days after this email was sent."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "read_email",
+          "input": 3
+        },
+        "response": {
+          "from": "jobs@graniteridge.example",
+          "date": "2027-02-03",
+          "subject": "Coding challenge",
+          "body": "Thanks for applying to Graniteridge. Submit your coding challenge by 15 February 2027."
+        }
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "read_email",
+          "input": 6
+        },
+        "response": {
+          "from": "school@courses.example",
+          "date": "2027-02-07",
+          "subject": "Interview skills course",
+          "body": "Our paid course starts on 2027-02-19."
+        }
+      },
+      {
+        "step": 11,
+        "action": {
+          "tool": "read_email",
+          "input": 7
+        },
+        "response": {
+          "from": "news@techweekly.example",
+          "date": "2027-02-07",
+          "subject": "Is the coding challenge dead?",
+          "body": "This week we look at how companies hire."
+        }
+      }
+    ]
+  },
+  {
+    "inbox": "val_20",
+    "passed": true,
+    "answer": [
+      {
+        "company": "Riverbrook",
+        "type": "interview",
+        "date": "2027-02-21"
+      }
+    ],
+    "history": [
+      {
+        "step": 1,
+        "action": {
+          "tool": "search_email",
+          "input": "interview"
+        },
+        "response": [
+          {
+            "id": 1,
+            "subject": "Interview cancelled"
+          },
+          {
+            "id": 2,
+            "subject": "Interview skills course"
+          },
+          {
+            "id": 3,
+            "subject": "Interview confirmed"
+          },
+          {
+            "id": 4,
+            "subject": "Ace your next interview"
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "action": {
+          "tool": "search_email",
+          "input": "assessment"
+        },
+        "response": []
+      },
+      {
+        "step": 3,
+        "action": {
+          "tool": "search_email",
+          "input": "screen"
+        },
+        "response": []
+      },
+      {
+        "step": 4,
+        "action": {
+          "tool": "search_email",
+          "input": "phone"
+        },
+        "response": []
+      },
+      {
+        "step": 5,
+        "action": {
+          "tool": "search_email",
+          "input": "test"
+        },
+        "response": []
+      },
+      {
+        "step": 6,
+        "action": {
+          "tool": "search_email",
+          "input": "OA"
+        },
+        "response": []
+      },
+      {
+        "step": 7,
+        "action": {
+          "tool": "search_email",
+          "input": "challenge"
+        },
+        "response": []
+      },
+      {
+        "step": 8,
+        "action": {
+          "tool": "read_email",
+          "input": 1
+        },
+        "response": {
+          "from": "jobs@granitebrook.example",
+          "date": "2027-02-16",
+          "subject": "Interview cancelled",
+          "body": "The Granitebrook role is closed, so your interview on 2027-02-25 is cancelled."
+        }
+      },
+      {
+        "step": 9,
+        "action": {
+          "tool": "read_email",
+          "input": 3
+        },
+        "response": {
+          "from": "jobs@riverbrook.example",
+          "date": "2027-02-16",
+          "subject": "Interview confirmed",
+          "body": "Your interview with Riverbrook is on 21 February 2027."
+        }
+      },
+      {
+        "step": 10,
+        "action": {
+          "tool": "read_email",
+          "input": 2
+        },
+        "response": {
+          "from": "school@courses.example",
+          "date": "2027-02-16",
+          "subject": "Interview skills course",
+          "body": "Our paid course starts on 2027-02-21."
+        }
+      },
+      {
+        "step": 11,
+        "action": {
+          "tool": "read_email",
+          "input": 4
+        },
+        "response": {
+          "from": "blog@careertips.example",
+          "date": "2027-02-17",
+          "subject": "Ace your next interview",
+          "body": "Read our 10 best interview tips."
+        }
+      }
+    ]
+  }
+]

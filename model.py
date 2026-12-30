@@ -1,5 +1,6 @@
 """Connects the agent loop to a real AI model over the internet."""
 import json
+import random
 import time
 import urllib.error
 import urllib.request
@@ -50,13 +51,14 @@ def parse_action(text):
     return action
 
 
-def send(url, api_key, body, timeout=60, tries=5):
+def send(url, api_key, body, timeout=60, tries=12):
     """Send one request, waiting and retrying if the server is busy."""
     request = urllib.request.Request(
         url,
         data=json.dumps(body).encode(),
         headers={"Authorization": "Bearer " + api_key, "Content-Type": "application/json"},
     )
+    timeouts = 0
     for attempt in range(tries):
         try:
             with urllib.request.urlopen(request, timeout=timeout) as reply:
@@ -66,11 +68,14 @@ def send(url, api_key, body, timeout=60, tries=5):
             if not is_busy or attempt == tries - 1:
                 message = error.read().decode(errors="replace")[:300]
                 raise SystemExit(f"The server refused the request ({error.code}): {message}")
-            wait = 5 * 2 ** attempt
-            print(f"  The model is busy ({error.code}), trying again in {wait} seconds...", flush=True)
+            # Wait longer each time, up to a minute. The random part stops requests retrying together.
+            wait = min(5 * 2 ** attempt, 60) + random.uniform(0, 3)
+            if attempt >= 3:
+                print("  Still waiting for the model (this is normal)...", flush=True)
             time.sleep(wait)
         except (urllib.error.URLError, TimeoutError) as error:
-            if attempt == tries - 1:
+            timeouts += 1
+            if timeouts == 5 or attempt == tries - 1:
                 raise SystemExit(f"Could not reach the server: {error}")
             print("  No reply in time, asking again...", flush=True)
 
